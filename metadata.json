@@ -1,0 +1,7 @@
+{
+  "name": "LedgerPro - Modern Accounting & Bookkeeping",
+  "description": "A professional accounting and bookkeeping platform for small businesses and freelancers, featuring automated reporting, client portals, and AI-powered financial insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
